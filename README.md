@@ -1,6 +1,6 @@
 <h1 align="center">Saurav Poudel</h1>
 <p align="center"><strong>Data engineering · Software engineering · Applied AI</strong><br>Looking for a full-time role starting May 2027</p>
-<p align="center"><img src="https://raw.githubusercontent.com/poudelsv/poudelsv/main/delta-profile-banner.gif" width="960" alt="Saurav Poudel in animated pixel art. Looking for a full-time role starting May 2027. Salesforce Catering Connect reported a 50% increase in case throughput, from an indexed baseline of 100 to 150."></p>
+<p align="center"><a href="https://poudelsv.github.io/portfolio-atlas/"><img src="https://raw.githubusercontent.com/poudelsv/poudelsv/main/portfolio-atlas-mark.png" width="960" alt="Portfolio Atlas. A pixel-art Earth with sapo riding a momo in orbit. Open the portfolio."></a></p>
 <p align="center"><a href="https://poudelsv.github.io/portfolio-atlas/">Portfolio Atlas ↗</a> &nbsp;·&nbsp; <a href="https://poudelsv.github.io/portfolio-atlas/resume.html">Résumé ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/poudelsv/">LinkedIn ↗</a></p>
 
 ## Project map
