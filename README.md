@@ -5,7 +5,16 @@
 
 ## Project map
 
-Choose a stop to see what I built, the result, and the case study or source code.
+I build data pipelines, software, and forecasts that help people make decisions in airline operations, healthcare, and energy markets. Choose a project to see what I built and how I evaluated it.
+
+<details open>
+<summary><strong>New York Natural Gas Basis Forecast</strong> · Energy markets · <strong>201 matched one-day forecasts</strong></summary>
+
+My Data Technologies Analytics capstone tested whether weather and storage could warn of unusually high New York gas prices relative to Henry Hub. Adding archived weather forecasts improved the probability score across three held-out winters. At the tested 20% alert setting, the model warned in time for zero of five spike episodes. The demo lets you replay historical quotes and see how changing the alert setting affects warnings.
+
+[Open the live demo](https://poudelsv.github.io/ny-gas-basis-forecast/) · [Read the case study](https://poudelsv.github.io/portfolio-atlas/projects.html?project=new-york-natural-gas-basis-forecast#works) · [GitHub (private repository)](https://github.com/poudelsv/ny-gas-basis-forecast)
+
+</details>
 
 <details>
 <summary><strong>Salesforce Catering Connect</strong> · Delta Air Lines and IBM · <strong>50% reported increase in case throughput</strong></summary>
@@ -39,7 +48,7 @@ Built a Palantir Foundry prototype covering **10+ stations**. Planners can trace
 
 Built the forecasting view for a team-built inventory app and extended its transaction model to support SKU-level projections. Evaluated forecasts with rolling test windows. Used React, TypeScript, .NET, SQL Server, and Python.
 
-[View team code ↗](https://github.com/nate-osterfeld/Supply-Smart) · [Read the case study ↗](https://poudelsv.github.io/portfolio-atlas/projects.html?project=supplysmart#works)
+[View repository ↗](https://github.com/poudelsv/Supply-Smart) · [Read the case study ↗](https://poudelsv.github.io/portfolio-atlas/projects.html?project=supplysmart#works)
 
 </details>
 
